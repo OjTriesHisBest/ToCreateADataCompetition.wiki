@@ -1,7 +1,6 @@
 # Themes and datasets 
 
 Welcome to the main part of the competition! Here you will find information theme, recommended data sets and more! 
----
 
 # October 2021 - Films
 
