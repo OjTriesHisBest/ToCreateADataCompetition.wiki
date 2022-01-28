@@ -16,9 +16,7 @@ We will provide some recommendations for datasets but you do not *have* to use t
 
 ## The schedule and themes
 
-* October 2021 - Films
-* November 2021 - Money 
-* February 2022 - Food
+* October 2021 - March 2022 - Films, Money and Food
 * March 2022 - TBC
 * April 2022 - TBC
 * May 2022 - TBC
